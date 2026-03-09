@@ -1,0 +1,125 @@
+WEBVTT
+
+0
+00:00:00.629 --> 00:00:00.639
+First,
+
+1
+00:00:01.590 --> 00:00:06.110
+I'm setting up a basic 24 frame walk cycle in Mojo Pro,
+
+2
+00:00:06.300 --> 00:00:07.679
+using a bone rig.
+
+3
+00:00:08.689 --> 00:00:09.789
+For this example,
+
+4
+00:00:10.000 --> 00:00:14.840
+I want one full step cycle to play smoothly and loop cleanly.
+
+5
+00:00:15.279 --> 00:00:15.760
+So,
+
+6
+00:00:15.840 --> 00:00:18.700
+I'll be working with a 24 frame sequence.
+
+7
+00:00:19.120 --> 00:00:22.440
+I'm starting on frame one with the first contact pose.
+
+8
+00:00:23.000 --> 00:00:25.409
+This is where the front heel touches down
+
+9
+00:00:25.569 --> 00:00:28.040
+while the back foot finishes pushing off.
+
+10
+00:00:28.440 --> 00:00:31.030
+This pose helps define the stride length
+
+11
+00:00:31.250 --> 00:00:33.110
+and the overall rhythm
+
+12
+00:00:33.290 --> 00:00:34.139
+of the walk.
+
+13
+00:00:34.529 --> 00:00:36.040
+As I pose the legs,
+
+14
+00:00:36.150 --> 00:00:40.869
+I'm also checking the arms and torso so the character feels balanced.
+
+15
+00:00:41.369 --> 00:00:43.369
+Even in a simple walk cycle,
+
+16
+00:00:43.610 --> 00:00:45.990
+the whole body should support the motion.
+
+17
+00:00:46.419 --> 00:00:47.849
+Once frame one is set,
+
+18
+00:00:48.130 --> 00:00:50.990
+I'm copying that same contact pose
+
+19
+00:00:51.189 --> 00:00:52.409
+to the end of the cycle.
+
+20
+00:00:53.150 --> 00:00:54.130
+In this case,
+
+21
+00:00:54.310 --> 00:00:57.669
+that gives me a matching pose at frame 25,
+
+22
+00:00:57.990 --> 00:01:01.409
+which helps the loop play back without a visible pop.
+
+23
+00:01:01.950 --> 00:01:02.729
+At this stage,
+
+24
+00:01:02.869 --> 00:01:04.769
+I'm not worrying about polish.
+
+25
+00:01:04.989 --> 00:01:08.889
+I just want a clean starting pose and a matching end pose
+
+26
+00:01:09.190 --> 00:01:11.870
+and a solid foundation for the rest of the cycle.
+
+27
+00:01:12.760 --> 00:01:13.750
+Before moving on,
+
+28
+00:01:13.989 --> 00:01:18.370
+I'll scrub the first and last contact poses to make sure they match.
+
+29
+00:01:18.830 --> 00:01:20.470
+If these frames don't line up,
+
+30
+00:01:20.629 --> 00:01:22.550
+the loop won't feel seamless.

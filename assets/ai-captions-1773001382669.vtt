@@ -1,0 +1,73 @@
+WEBVTT
+
+0
+00:00:00.720 --> 00:00:03.650
+Here I'm building the second half of the walk cycle
+
+1
+00:00:03.650 --> 00:00:07.420
+by repeating the same pose sequence on the opposite side.
+
+2
+00:00:07.840 --> 00:00:11.840
+That means swapping the limbs for the second contact pose,
+
+3
+00:00:12.119 --> 00:00:13.880
+then repeating the down,
+
+4
+00:00:14.159 --> 00:00:14.600
+passing,
+
+5
+00:00:14.720 --> 00:00:16.059
+and up positions
+
+6
+00:00:16.239 --> 00:00:19.379
+so the character completes a two full step loop.
+
+7
+00:00:20.000 --> 00:00:21.559
+As I preview the animation,
+
+8
+00:00:21.680 --> 00:00:23.280
+I'm checking for foot sliding.
+
+9
+00:00:23.670 --> 00:00:25.110
+If a foot is planted,
+
+10
+00:00:25.350 --> 00:00:26.969
+it should stay in place.
+
+11
+00:00:27.149 --> 00:00:28.139
+If it drifts,
+
+12
+00:00:28.350 --> 00:00:31.729
+the wok can lose its sense of weight very quickly.
+
+13
+00:00:32.310 --> 00:00:34.849
+So before I worry about that extra polish,
+
+14
+00:00:35.020 --> 00:00:37.669
+I make sure the feet feel grounded and the
+
+15
+00:00:37.669 --> 00:00:41.209
+cycle returns cleanly to the first contact pose.
+
+16
+00:00:41.630 --> 00:00:43.419
+Once that foundation is working,
+
+17
+00:00:43.709 --> 00:00:46.529
+the rest of the refinement becomes much easier.

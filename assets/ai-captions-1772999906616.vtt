@@ -1,0 +1,133 @@
+WEBVTT
+
+0
+00:00:00.389 --> 00:00:03.930
+Now that the loop has a clear starting and ending point,
+
+1
+00:00:04.230 --> 00:00:07.360
+I can block in the main poses that define the walk.
+
+2
+00:00:08.399 --> 00:00:11.840
+I already have the first contact pose on frame one.
+
+3
+00:00:12.630 --> 00:00:13.310
+From there,
+
+4
+00:00:13.430 --> 00:00:15.329
+I'm adding the down pose
+
+5
+00:00:15.470 --> 00:00:17.209
+at around frame 3.
+
+6
+00:00:17.590 --> 00:00:19.690
+This is where the body drops slightly
+
+7
+00:00:19.920 --> 00:00:22.989
+as the character's weight settles onto the front leg.
+
+8
+00:00:23.770 --> 00:00:25.649
+That small drop is important
+
+9
+00:00:26.020 --> 00:00:28.299
+because it gives the walk a sense of weight.
+
+10
+00:00:29.129 --> 00:00:29.670
+Next,
+
+11
+00:00:29.770 --> 00:00:31.430
+at around frame 6,
+
+12
+00:00:31.610 --> 00:00:33.669
+I'm adding the passing pose.
+
+13
+00:00:34.020 --> 00:00:37.590
+This is where the back leg passes underneath the body.
+
+14
+00:00:38.049 --> 00:00:40.909
+It's a useful pose for checking the character's balance
+
+15
+00:00:41.130 --> 00:00:43.549
+and making sure the movement feels centered.
+
+16
+00:00:43.970 --> 00:00:44.229
+Then
+
+17
+00:00:44.450 --> 00:00:45.490
+at frame 9,
+
+18
+00:00:45.569 --> 00:00:47.290
+I'm creating the up pose,
+
+19
+00:00:47.770 --> 00:00:49.310
+sometimes called the high point.
+
+20
+00:00:49.770 --> 00:00:52.310
+This is where the body rises slightly
+
+21
+00:00:52.490 --> 00:00:54.630
+as the back leg drives forward.
+
+22
+00:00:55.259 --> 00:00:58.950
+That lift helps add spring and energy to the walk.
+
+23
+00:00:59.860 --> 00:01:00.650
+At this stage,
+
+24
+00:01:00.849 --> 00:01:04.870
+I'm focusing on the overall shape and spacing of the poses,
+
+25
+00:01:05.190 --> 00:01:06.870
+not fine details.
+
+26
+00:01:07.110 --> 00:01:10.099
+If the key poses look clear and balanced,
+
+27
+00:01:10.349 --> 00:01:13.349
+the walk cycle usually becomes easier to refine.
+
+28
+00:01:14.290 --> 00:01:16.500
+Once these four poses are in place,
+
+29
+00:01:16.730 --> 00:01:20.830
+I can preview the motion and start checking whether the stride feels natural,
+
+30
+00:01:21.410 --> 00:01:23.029
+whether the hips are moving enough,
+
+31
+00:01:23.290 --> 00:01:25.419
+and whether anything feels too stiff
+
+32
+00:01:25.639 --> 00:01:26.330
+or floaty.
